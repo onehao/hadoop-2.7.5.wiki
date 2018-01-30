@@ -122,6 +122,7 @@ ResourceManager到底在干些什么；
 第二章：更高效的WordCount
 
 2.1 学点SQL吧
+https://hortonworks.com/blog/hbase-hive-better-together/ 
 
 你知道数据库吗？你会写SQL吗？
 
